@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 144" role="img" aria-labelledby="title desc">
+  <title id="title">ПЗСМ</title>
+  <desc id="desc">Приморский завод строительных материалов</desc>
+  <g fill="#D7FF00">
+    <path d="M0 0h64v64H0zM72 0h64v64H72zM0 72h64v64H0zM72 72h64v64H72z"/>
+  </g>
+  <g fill="#302E2E">
+    <path d="M34 36h6v28h-6zM72 19h40v6H72zM72 38h40v6H72zM36 92h28v6H36zM91 104h6v32h-6zM112 104h6v32h-6z"/>
+  </g>
+  <g fill="#fff" font-family="Arial, sans-serif" font-weight="700" font-size="28">
+    <text x="166" y="30">ПРИМОРСКИЙ</text>
+    <text x="166" y="64">ЗАВОД</text>
+    <text x="166" y="98">СТРОИТЕЛЬНЫХ</text>
+    <text x="166" y="132">МАТЕРИАЛОВ</text>
+  </g>
+</svg>
